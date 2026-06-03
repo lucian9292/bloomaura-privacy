@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cont confirmat — Bloom</title>
+  <style>
+    :root {
+      --plum: #B784C4;
+      --berry: #E59CB0;
+      --accent: #A765B8;
+      --bg: #FDF7FB;
+      --text: #3D2645;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 24px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      padding: 0 0 36px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(167, 101, 184, 0.18);
+    }
+    header {
+      background: linear-gradient(135deg, var(--plum), var(--berry));
+      color: #fff;
+      padding: 44px 24px 36px;
+    }
+    .check {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+      font-size: 40px;
+    }
+    h1 { font-size: 26px; font-weight: 800; margin: 0; }
+    .body { padding: 28px 28px 0; }
+    p { font-size: 16px; color: #4A4A4A; margin: 0 0 14px; }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 15px 30px;
+      border-radius: 999px;
+    }
+    .hint { font-size: 13px; color: #9A9A9A; margin-top: 22px; }
+    .en { font-size: 13px; color: #9A9A9A; margin-top: 6px; font-style: italic; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <div class="check" aria-hidden="true">🌸</div>
+      <h1>Cont confirmat!</h1>
+    </header>
+    <div class="body">
+      <p>Emailul tău a fost verificat cu succes.</p>
+      <p>Întoarce-te în aplicația <strong>Bloom</strong> și conectează-te cu emailul și parola ta ca să-ți începi călătoria. 💗</p>
+      <a class="btn" href="bloomaura://">Deschide aplicația Bloom</a>
+      <p class="hint">Dacă butonul nu deschide aplicația, deschide-o manual de pe ecranul telefonului și apasă „Conectează-te".</p>
+      <p class="en">Your account is confirmed. Return to the Bloom app and sign in with your email and password.</p>
+    </div>
+  </main>
+</body>
+</html>
